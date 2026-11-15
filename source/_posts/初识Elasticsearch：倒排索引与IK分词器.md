@@ -3,7 +3,9 @@ title: "初识 Elasticsearch：倒排索引、IK 分词器与核心概念"
 description: "从 MySQL 模糊查询的瓶颈出发，讲清倒排索引为什么快，用一条商品文档走完写入、分词、建索引、查询的完整流程，并完成 IK 分词器的安装、粒度对比与扩展词配置。"
 date: 2026-11-15
 tags: [ElasticSearch]
-categories: [JAVA后端]
+categories:
+  - 中间件
+  - ElasticSearch
 ---
 
 # 初识 Elasticsearch：倒排索引、IK 分词器与核心概念
