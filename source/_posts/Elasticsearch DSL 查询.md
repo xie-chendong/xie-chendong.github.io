@@ -1,7 +1,7 @@
 ---
 title: "Elasticsearch DSL 查询"
 description: "从 DSL 的请求骨架和结果结构讲起，用 tb_shop 店铺索引跑通全文检索、精确查询、地理查询、布尔组合、排序分页高亮和三类聚合，并纠正容易写错的字段名与嵌套位置。"
-date: 2026-12-06
+date: 2026-11-20
 tags: [ElasticSearch]
 categories:
   - 中间件
